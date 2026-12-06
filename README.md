@@ -4,7 +4,7 @@
 
 A small, independent Python CLI. No dependencies, account, API key, or APK download required.
 
-[Quick start](#quick-start) · [Commands](#commands) · [What it verifies](#what-it-verifies) · [Tests](#tests)
+[Quick start](#quick-start) · [Commands](#commands) · [What it verifies](#what-it-verifies) · [Compatibility](#compatibility) · [Tests](#tests)
 
 ## Quick start
 
@@ -56,6 +56,11 @@ Accepts a single GitHub entry, a list, or an export with an `apps` array (schema
 
 > [!NOTE]
 > The generated APK filter matches **one exact filename**. Rerun the command if it changes. Untagged CI artifacts and direct APK sources are not supported.
+
+## Compatibility
+
+- **Tracking a GitHub fork:** Works like any other public repo if the fork publishes an APK as a GitHub Release asset. A CI-only ZIP is not supported.
+- **Importing into an Obtainium fork:** Official Obtainium v1.7.5 is the verified format target. [ObtainX documents support for Obtainium links](https://github.com/bikram-agarwal/ObtainX/releases), but this CLI’s output hasn’t been tested in ObtainX or Obtainium+ on a device.
 
 <details>
 <summary>Release selection and upstream references</summary>
