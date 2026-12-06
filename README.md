@@ -88,3 +88,4 @@ Thanks to the maintainers and contributors who make direct-from-source Android a
 - [Obtainium](https://github.com/ImranR98/Obtainium), the original project, maintained by [Imran R.](https://github.com/ImranR98)
 - [ObtainX](https://github.com/bikram-agarwal/ObtainX), maintained by [Bikram Agarwal](https://github.com/bikram-agarwal)
 - [Obtainium+](https://github.com/thejaustin/ObtainiumPlus), maintained by [thejaustin](https://github.com/thejaustin)
+- [Obtainium Apps](https://apps.obtainium.imranr.dev/) and its contributors, for curating community-submitted app configurations. The CLI does not use the catalog at runtime.
