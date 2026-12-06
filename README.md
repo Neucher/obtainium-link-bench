@@ -80,3 +80,11 @@ python3 test_bench.py -v
 ```
 
 The tests use synthetic releases and exports. They cover APK selection, ambiguous matches, invalid inputs, and import link round-tripping.
+
+## Special thanks
+
+Thanks to the maintainers and contributors who make direct-from-source Android app updates possible:
+
+- [Obtainium](https://github.com/ImranR98/Obtainium), the original project, maintained by [Imran R.](https://github.com/ImranR98)
+- [ObtainX](https://github.com/bikram-agarwal/ObtainX), maintained by [Bikram Agarwal](https://github.com/bikram-agarwal)
+- [Obtainium+](https://github.com/thejaustin/ObtainiumPlus), maintained by [thejaustin](https://github.com/thejaustin)
